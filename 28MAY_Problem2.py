@@ -9,7 +9,7 @@ x="y"
 
 while x=="y":
 
-    marks=float(input("enter marks of student"))
+    marks=float(input("Enter marks of student"))
     record.append(marks)
     x=input("do you want to enter any more records? (y/n)")
 
